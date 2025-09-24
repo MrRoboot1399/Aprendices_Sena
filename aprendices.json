@@ -1,0 +1,128 @@
+[
+  {
+    "documento": "1001001",
+    "nombre": "Juan Pérez",
+    "programa": "ADSO",
+    "ficha": 3064975,
+    "nivel": "Tecnólogo",
+    "estado": "Activo",
+    "estadoFicha": "En ejecución"
+  },
+  {
+    "documento": "1001002",
+    "nombre": "Ana Gómez",
+    "programa": "ADSO",
+    "ficha": 3064975,
+    "nivel": "Tecnólogo",
+    "estado": "Retiro Voluntario",
+    "estadoFicha": "En ejecución"
+  },
+  {
+    "documento": "1001003",
+    "nombre": "Carlos Ruiz",
+    "programa": "ADSO",
+    "ficha": 3064975,
+    "nivel": "Tecnólogo",
+    "estado": "Aplazado",
+    "estadoFicha": "En ejecución"
+  },
+  {
+    "documento": "1002001",
+    "nombre": "María López",
+    "programa": "Contabilidad",
+    "ficha": 2088991,
+    "nivel": "Técnico",
+    "estado": "Activo",
+    "estadoFicha": "Finalizada"
+  },
+  {
+    "documento": "1002002",
+    "nombre": "José Martínez",
+    "programa": "Contabilidad",
+    "ficha": 2088991,
+    "nivel": "Técnico",
+    "estado": "Retiro Voluntario",
+    "estadoFicha": "Finalizada"
+  },
+  {
+    "documento": "1002003",
+    "nombre": "Luisa Ramírez",
+    "programa": "Contabilidad",
+    "ficha": 2088991,
+    "nivel": "Técnico",
+    "estado": "Activo",
+    "estadoFicha": "Finalizada"
+  },
+  {
+    "documento": "1003001",
+    "nombre": "Felipe Torres",
+    "programa": "Cocina",
+    "ficha": 5091220,
+    "nivel": "Operario",
+    "estado": "Activo",
+    "estadoFicha": "En ejecución"
+  },
+  {
+    "documento": "1003002",
+    "nombre": "Laura Méndez",
+    "programa": "Cocina",
+    "ficha": 5091220,
+    "nivel": "Operario",
+    "estado": "Activo",
+    "estadoFicha": "En ejecución"
+  },
+  {
+    "documento": "1004001",
+    "nombre": "Pedro Castillo",
+    "programa": "Inglés",
+    "ficha": 7770011,
+    "nivel": "Curso",
+    "estado": "Activo",
+    "estadoFicha": "En ejecución"
+  },
+  {
+    "documento": "1004002",
+    "nombre": "Camila Restrepo",
+    "programa": "Inglés",
+    "ficha": 7770011,
+    "nivel": "Curso",
+    "estado": "Retiro Voluntario",
+    "estadoFicha": "En ejecución"
+  },
+  {
+    "documento": "1004003",
+    "nombre": "Andrés Salazar",
+    "programa": "Inglés",
+    "ficha": 7770011,
+    "nivel": "Curso",
+    "estado": "Aplazado",
+    "estadoFicha": "En ejecución"
+  },
+  {
+    "documento": "1005001",
+    "nombre": "Sofía Cárdenas",
+    "programa": "Sistemas",
+    "ficha": 9001234,
+    "nivel": "Técnico",
+    "estado": "Activo",
+    "estadoFicha": "En ejecución"
+  },
+  {
+    "documento": "1005002",
+    "nombre": "David Herrera",
+    "programa": "Sistemas",
+    "ficha": 9001234,
+    "nivel": "Técnico",
+    "estado": "Activo",
+    "estadoFicha": "En ejecución"
+  },
+  {
+    "documento": "1005003",
+    "nombre": "Valentina Ortiz",
+    "programa": "Sistemas",
+    "ficha": 9001234,
+    "nivel": "Técnico",
+    "estado": "Retiro Voluntario",
+    "estadoFicha": "En ejecución"
+  }
+]
